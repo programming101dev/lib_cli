@@ -1,0 +1,5 @@
+function	function_usr	require_arguments	require_result
+p101_getopt	c:@F@p101_getopt	false	false
+p101_getopt_long	c:@F@p101_getopt_long	false	false
+p101_getopt_long_only	c:@F@p101_getopt_long_only	false	false
+p101_getsubopt	c:@F@p101_getsubopt	false	false
